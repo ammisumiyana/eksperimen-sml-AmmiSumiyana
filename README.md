@@ -92,7 +92,7 @@ docker run -p 3000:3000 grafana/grafana
 
 ## 🔗 Links
 
-- GitHub Eksperimen: https://github.com/ammii/Eksperimen_SML_Ammii
-- GitHub Workflow-CI: https://github.com/ammii/Workflow-CI
+- GitHub Eksperimen: https://github.com/ammisumiyana/eksperimen-sml-AmmiSumiyana
+- GitHub Workflow-CI: https://github.com/ammisumiyana/Workflow-CI-AmmiSumiyana
 - DagsHub: https://dagshub.com/ammii/MSML-HeartDisease
 - Docker Hub: https://hub.docker.com/r/ammii/heart-disease-ml
